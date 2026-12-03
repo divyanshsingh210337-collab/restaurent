@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sunny Side Restaurant</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      color: #2b2118;
+      font-family: Arial, sans-serif;
+      background: #fffaf2;
+    }
+
+    header {
+      padding: 20px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #602d1d;
+      color: white;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 24px;
+    }
+
+    nav a {
+      margin-left: 18px;
+      color: white;
+      text-decoration: none;
+    }
+
+    .hero {
+      padding: 90px 20px;
+      text-align: center;
+      color: white;
+      background: linear-gradient(#0007, #0007),
+        url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1400&q=80")
+        center/cover;
+    }
+
+    .hero h2 {
+      margin: 0 0 12px;
+      font-size: 46px;
+    }
+
+    .hero p {
+      font-size: 18px;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 12px 20px;
+      border-radius: 6px;
+      background: #e28a36;
+      color: white;
+      text-decoration: none;
+    }
+
+    section {
+      padding: 50px 8%;
+    }
+
+    section h2 {
+      text-align: center;
+      color: #602d1d;
+    }
+
+    .menu {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+      margin-top: 28px;
+    }
+
+    .dish {
+      padding: 20px;
+      border-radius: 10px;
+      background: white;
+      box-shadow: 0 3px 12px #0001;
+    }
+
+    .dish h3 {
+      margin-top: 0;
+    }
+
+    .price {
+      color: #b45c22;
+      font-weight: bold;
+    }
+
+    .about {
+      text-align: center;
+      line-height: 1.6;
+    }
+
+    .contact {
+      text-align: center;
+      background: #f3e4d2;
+      line-height: 1.8;
+    }
+
+    footer {
+      padding: 16px;
+      text-align: center;
+      color: white;
+      background: #602d1d;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      nav a {
+        margin: 0 8px;
+      }
+
+      .hero h2 {
+        font-size: 34px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Sunny Side</h1>
+    <nav>
+      <a href="#menu">Menu</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h2>Good food, good company</h2>
+      <p>Freshly made meals for every occasion.</p>
+      <a class="button" href="#menu">See Our Menu</a>
+    </section>
+
+    <section id="menu">
+      <h2>Popular Dishes</h2>
+      <div class="menu">
+        <article class="dish">
+          <h3>Garden Burger</h3>
+          <p>A tasty grilled burger with fresh greens and house sauce.</p>
+          <p class="price">$12</p>
+        </article>
+
+        <article class="dish">
+          <h3>Creamy Pasta</h3>
+          <p>Pasta tossed in a creamy sauce with herbs and parmesan.</p>
+          <p class="price">$15</p>
+        </article>
+
+        <article class="dish">
+          <h3>Roasted Veggie Bowl</h3>
+          <p>Seasonal vegetables, rice, and a tangy dressing.</p>
+          <p class="price">$11</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <h2>About Us</h2>
+      <p>
+        Sunny Side is a neighborhood restaurant serving fresh, comforting
+        food in a relaxed and welcoming space.
+      </p>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Visit Us</h2>
+      <p>12 Market Street, Your City</p>
+      <p>Open daily: 11:00 AM – 10:00 PM</p>
+      <p>Email: hello@sunnyside.example</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Sunny Side Restaurant</p>
+  </footer>
+</body>
+</html>
